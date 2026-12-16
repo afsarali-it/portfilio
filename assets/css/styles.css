@@ -38,3 +38,5 @@
 @keyframes titleReveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 @keyframes iconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 @media(max-width:600px){.hero-video{display:block;opacity:.18;animation:none}.hero-video-overlay{display:block;background:linear-gradient(180deg,rgba(4,12,23,.9),rgba(4,12,23,.88))}}
+
+.form-status{margin-top:10px;font-size:.75rem;font-weight:700;min-height:18px}.form-status.success{color:#159b75}.form-status.error{color:#c94b4b}.contact-form button:disabled{opacity:.7;cursor:wait}.bx-spin{animation:bxspin 1s linear infinite}@keyframes bxspin{to{transform:rotate(360deg)}}
